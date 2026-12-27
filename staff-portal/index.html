@@ -1,0 +1,313 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Discipline Management · RNS First Grade College</title><meta name="theme-color" content="#3956da"><style>
+*{box-sizing:border-box}body{--ink:#14234a;--sub:#52647f;--glass:#ffffffab;--paper:#ffffffed;--line:#526da421;--blue:#294cc5;--soft:#4563ea11;--shadow:0 14px 50px #2644870b;color-scheme:light;margin:0;color:var(--ink);font:14px/1.55 Inter,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 84% 0%,#c6f3ef,transparent 43%),radial-gradient(ellipse at 16% 18%,#dbe0ff,transparent 55%),#f2f6fb;background-attachment:fixed;min-height:100vh}
+body.dark{--ink:#f1f5ff;--sub:#a9bad7;--glass:#142039bf;--paper:#172640fa;--line:#a4bffa25;--blue:#9bbaff;--soft:#87a6ff20;--shadow:0 12px 50px #05081824;color-scheme:dark;background:radial-gradient(ellipse at 88% 0%,#0c4249,transparent 45%),radial-gradient(ellipse at 15% 4%,#202e64,transparent 55%),#091121;background-attachment:fixed}
+h1,h2,h3,p{margin:0 0 9px}h1{font-size:clamp(26px,3vw,36px);letter-spacing:-1.3px;line-height:1.2}h2{font-size:18px;letter-spacing:-.45px}h3{font-size:15px}small,.sub,label{color:var(--sub);font-size:13px}small{display:block}b,strong{font-weight:650}button,input,select,textarea{font:inherit;color:inherit;border:1px solid var(--line);border-radius:12px;background:var(--glass);padding:11px 14px;max-width:100%;min-width:0}button,a{cursor:pointer;font-weight:600}button{display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:box-shadow .18s}button:hover,.row:hover{background:var(--soft);color:var(--blue)}button:disabled{pointer-events:none;opacity:.55}button.primary,.primary:hover{background:linear-gradient(120deg,#3156d8,#5949d8);color:white;box-shadow:0 6px 18px #3646ca25;border-color:transparent}button.flat{border:0;background:transparent;color:var(--blue)}button svg{width:18px;height:18px;flex-shrink:0}input:not([type=checkbox]),select,textarea{width:100%;display:block;margin-top:5px;background:var(--paper)}input[type=checkbox]{accent-color:#4856db;width:18px;height:18px}label{display:block;margin:10px 0;font-weight:550}textarea{min-height:85px}option{background:var(--paper);color:var(--ink)}:focus-visible{outline:3px solid #7298ff}a{color:var(--blue)}
+.glass,dialog{border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(24px);border-radius:22px;box-shadow:var(--shadow);padding:22px;min-width:0}.flex,.between,.tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.tools>*{flex:1 1 128px}.tools input,.tools select{margin:0}.grid,.metrics,.split{display:grid;gap:16px;margin:18px 0;grid-template-columns:1fr 1fr}.split{grid-template-columns:minmax(0,1.65fr) minmax(260px,1fr)}.metrics{grid-template-columns:repeat(4,1fr)}.metrics button{align-items:start;flex-direction:column;text-align:left;gap:3px}.metrics strong{font-size:31px;letter-spacing:-1px}.metrics svg{color:var(--blue);margin-bottom:7px;width:22px;height:22px}.logo{display:flex;gap:12px;align-items:center;letter-spacing:-.65px;font-size:21px;font-weight:750}.logo small{font-size:11px;letter-spacing:0;font-weight:500}.mark{background:linear-gradient(140deg,#3467ee,#5242cf);border-radius:15px;display:grid;place-items:center;width:44px;height:44px;color:white;box-shadow:0 9px 24px #344bee30}.mark svg{width:28px}
+aside{position:fixed;inset:16px auto 16px 16px;width:235px;display:flex;flex-direction:column;overflow:auto;z-index:4}aside.glass{padding:22px 14px}aside .logo{margin:0 6px 28px}nav button{display:flex;width:100%;justify-content:start;border:0;background:none;color:var(--sub);margin-bottom:4px;gap:12px}nav button.on{background:var(--soft);color:var(--blue)}.eyebrow{color:var(--sub);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.35px;margin:18px 10px 9px}.profile{margin-top:auto;overflow-wrap:anywhere;padding:15px 8px 0;border-top:1px solid var(--line)}main{margin-left:260px;padding:25px 3.2vw 70px;max-width:1620px}header{margin-bottom:28px}.avatar{width:36px;height:36px;border-radius:12px;background:var(--soft);color:var(--blue);display:grid;place-items:center;font-weight:700;flex:none}
+.row{color:var(--ink);display:flex;gap:12px;width:100%;justify-content:start;align-items:center;padding:14px 4px;border:0;border-bottom:1px solid var(--line);border-radius:0;text-align:left;background:none;font-weight:500;overflow-wrap:anywhere}.row:last-child{border:0}.grow{flex:1;min-width:0;overflow-wrap:anywhere}.badge{font-size:12px;padding:5px 10px;border-radius:20px;color:var(--blue);background:var(--soft);font-weight:600;display:inline-block}.amber{background:#ffedc9;color:#865000}.red{background:#ffe3e6;color:#aa2340}.green{background:#d7f6eb;color:#07684c}.muted{color:var(--sub);background:var(--line)}.empty{text-align:center;padding:32px 10px;color:var(--sub)}.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin:7px 0 15px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#526cf5,#53c9bd);border-radius:9px}.chart{height:150px;display:flex;align-items:end;gap:5%;justify-content:space-around}.chart div{height:100%;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:end;gap:4px}.chart i{background:linear-gradient(#6285ff,#4054d1);border-radius:7px;width:65%;min-height:3px}.chart small{font-size:11px}
+dialog{width:min(615px,94vw);color:inherit;background:var(--paper);max-height:90dvh;overflow:auto}dialog::backdrop{background:#0a153960;backdrop-filter:blur(6px)}.timeline{border-left:2px solid var(--line);padding:0 0 18px 18px;position:relative;overflow-wrap:anywhere}.timeline:before{content:"";position:absolute;left:-5px;top:7px;border-radius:50%;width:9px;height:9px;background:#5975e8}.login{display:grid;place-items:center;min-height:100dvh;padding:22px}.login article{width:min(440px,100%);padding:34px}.login h1{margin-top:34px}.login button.primary{width:100%;margin:12px 0}.notice{padding:12px;background:var(--soft);border-radius:12px;margin:12px 0;overflow-wrap:anywhere}.scroll{overflow:auto;max-height:46vh}#toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);z-index:20;background:#172344;color:white;border-radius:14px;padding:14px 20px;width:max-content;max-width:92vw;box-shadow:0 8px 20px #0002}#toast:empty,.mobile{display:none}video,img{max-width:100%}.choice{background:var(--soft);color:var(--blue);border-color:var(--blue)}.number{font-variant-numeric:tabular-nums}.error{color:#be3651}.dark .error{color:#ffadbc}
+@media(max-width:1080px){.split{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){aside{display:none}aside.open{display:flex;background:var(--paper);box-shadow:0 0 0 100vmax #10163866}main{margin:0;padding:17px 15px 90px}.mobile{display:flex}.glass,dialog{padding:16px}.grid{grid-template-columns:1fr;gap:2px}.metrics{gap:10px}.wide{display:none}.row{font-size:13px;gap:8px}.row small{font-size:11px}footer{position:fixed;bottom:0;left:0;right:0;justify-content:space-around;background:var(--paper);padding:9px 0;z-index:3}footer button{flex-direction:column;font-size:11px;gap:3px;padding:7px 10px;border:0;background:none}.login article{padding:24px}.badge{font-size:11px}}
+@media print{aside,header,footer,button:not(.row),.tools,#toast,.noprint{display:none!important}main{margin:0;padding:0}body,body.dark{background:white;--ink:black;--sub:#333;--glass:white}.row{break-inside:avoid}.glass{box-shadow:none;backdrop-filter:none}}
+.crest{display:block;width:54px;height:auto;flex:none;filter:drop-shadow(0 3px 5px #081b5826)}.login .crest{width:82px}.login .logo{gap:16px;font-size:25px}.login .logo small{font-size:13px}.login article{padding:27px 32px}.login h1{margin-top:20px}aside .logo{gap:9px;font-size:20px}aside .logo small{font-size:10.8px}header .crest{display:none}.dark .crest{filter:drop-shadow(0 0 5px #ffffff60)}
+@media(max-width:820px){header .crest{display:block;width:39px}header .flex{gap:6px}header button{padding:10px}header .badge{font-size:10px;padding:4px 6px}}
+@media(max-width:480px){.login article{padding:22px 18px}.login .crest{width:61px}.login .logo{gap:9px;font-size:21px}.login .logo small{font-size:11px}.login .between button.flat{padding:8px}.login{padding:12px}}
+@media(max-width:370px){header #sync{display:none}.login .crest{width:49px}.login .logo{font-size:18px}}
+.logo>div{line-height:1.14;letter-spacing:-.45px}.logo small{margin-top:5px;line-height:1.35}.login .logo{flex:1;min-width:0;font-size:clamp(17px,5vw,23px)}aside .logo{font-size:16px}aside .logo small{font-size:11px}.login .between:first-child{flex-wrap:nowrap}.login .between:first-child button{flex:none}.login article{max-width:100%}button.red{border-color:#f69da7}button.red:hover{background:#ffe3e6;color:#8d1231}@media(max-width:400px){.login .logo{font-size:17px}.login .logo small{font-size:11px}.login .crest{width:50px}}.monthGrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;max-width:760px;margin:auto}
+.monthGrid button{padding:5px 0;min-width:0;flex-direction:column;gap:2px;min-height:46px}
+.monthGrid button[aria-current]{outline:2px solid var(--blue);outline-offset:-2px}
+.monthGrid button[aria-pressed=true]{background:#354cba;color:white}
+.monthGrid button[aria-pressed=true] small{color:white}
+</style><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/192.png"><link rel="icon" href="/crest.webp"></head><body><div id="root"></div><div id="toast" role="status"></div><dialog id="modal"></dialog><script>const $=id=>document.getElementById(id),root=$('root'),dlg=$('modal'),base='/api',key=''
+const paths={Daily:'M3 5h18v16H3z M3 10h18 M8 3v4 M16 3v4 M7 14h3 M14 14h3 M7 17h3',Trash:'M4 7h16M6 7l1 14h10l1-14M9 7V3h6v4M10 11v6M14 11v6',Overview:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',Register:'M12 5v14M5 12h14',Cases:'M5 3h14v18H5z M9 8h6M9 12h6M9 16h4',Directory:'M3 6l9-4 9 4-9 4z M6 8v7q6 5 12 0V8M21 6v9',Staff:'M16 21v-2a5 5 0 0 0-5-5H8a5 5 0 0 0-5 5v2M9 3a4 4 0 1 0 .01 0M17 4q6 4 0 8M18 15q4 1 4 6',Reports:'M4 20V9M11 20V3M18 20V13',Alerts:'M4 17h16l-2-3V9a6 6 0 0 0-12 0v5zM10 21h4',Audit:'M3 12a9 9 0 1 0 3-7L3 8M3 3v5h5M12 7v5l4 2',Theme:'M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10',Menu:'M3 6h18M3 12h18M3 18h18',Shield:'M12 2l9 4v6q-1 7-9 10-8-3-9-10V6zM8 12l3 3 5-6',Review:'M12 3a9 9 0 1 0 .01 0M12 7v6M12 16v1',Settings:'M3 7h8m4 0h6M3 17h3m4 0h11M11 5h4v4h-4zM6 15h4v4H6z'}
+const icon=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[k]+'"/></svg>'
+const crest='<img class="crest" alt="RNS First Grade College crest" src="/crest.webp">'
+const logo='<div class="logo">'+crest+'<div>Discipline Management<small>RNS First Grade College</small></div></div>'
+let db,admin,session=JSON.parse(sessionStorage.dt||'null'),page='Overview',filter='',busy=false,stream,refresher,timeout,selected=new Set(),regToken,mode='login',sample=false,results=[],lastSync=0
+const h=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),dt=x=>new Date(x).toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Kolkata'}),day=x=>new Date(+new Date(x)+19800000).toISOString().slice(0,10),now=()=>new Date(Date.now()+19800000).toISOString().slice(0,16),num=i=>'DT-'+String(i).padStart(4,'0'),openCase=c=>!['Closed','Resolved','Duplicate','Rejected'].includes(c.status),valid=c=>['Confirmed','Warning','Action taken','Resolved','Closed'].includes(c.status),late=c=>openCase(c)&&Date.now()-Date.parse(c.created)>172800000
+const opts=(list,val)=>list.map(i=>'<option '+(i===val?'selected':'')+'>'+h(i)+'</option>').join(''),empty=t=>'<div class="empty">'+h(t)+'</div>',field=(title,name,value='',extra='')=>`<label>${title}<input name="${name}" value="${h(value)}" ${extra}></label>`,sel=(title,name,list,value)=>`<label>${title}<select name="${name}">${opts(list,value)}</select></label>`,btn=(name,fn,css='',ic='')=>`<button type="button" class="${css}" aria-label="${h(ic||name||'Action')}" onclick="${fn}">${ic?icon(ic):''}${name}</button>`,submit=t=>'<button class="primary">'+t+'</button>',readFields=e=>Object.fromEntries(new FormData(e.target)),badge=t=>`<span class="badge ${['Pending','Clarification','Warning'].includes(t)?'amber':['Escalated','Critical','Overdue'].includes(t)?'red':['Resolved','Closed','Confirmed'].includes(t)?'green':['Rejected','Duplicate'].includes(t)?'muted':''}">${h(t)}</span>`
+function notify(t){clearTimeout(timeout);$('toast').textContent=t;timeout=setTimeout(()=>$('toast').textContent='',6000)}
+function fail(e){let t=e.message||String(e);if(dlg.open&&$('problem'))$('problem').textContent=t;else notify(t)}
+window.onunhandledrejection=e=>fail(e.reason)
+function pop(title,body){stopCam();dlg.innerHTML=`<div class="between"><h2>${h(title)}</h2>${btn('✕','dlg.close()','flat')}</div>${body}<p id="problem" role="alert" class="error"></p>`;if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
+dlg.onclose=()=>{stopCam();dlg.innerHTML=''}
+function theme(toggle=false){let d=toggle?!document.body.classList.contains('dark'):localStorage.theme?localStorage.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;document.body.classList.toggle('dark',d);if(toggle)localStorage.theme=d?'dark':'light'}
+theme()
+async function api(path,data,token){
+let r=await fetch(base+path,{method:'POST',headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},body:JSON.stringify(data),signal:AbortSignal.timeout(30000)})
+let x=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(Error(x.message||x.msg||x.error_description||'Request failed '+r.status),{retry:r.status>=500});return x}
+function keep(x){session=x;sessionStorage.dt=JSON.stringify(x)}
+async function rpc(op,p={}){
+if(sample)return mock(op,p)
+if(!session)throw Error('Sign in again')
+if(session.expires_at<Date.now()/1000+60){refresher??=api('/auth/v1/token?grant_type=refresh_token',{refresh_token:session.refresh_token}).finally(()=>refresher=null);let x=await refresher;if(!session)throw Error('Session ended');keep(x)}
+return api('/rest/v1/rpc/discitrack',{op,p},session.access_token)}
+async function checkConnection(){
+let el=$('connection');el.textContent='Checking connection…'
+try{let r=await fetch(base+'/auth/v1/health',{cache:'no-store',signal:AbortSignal.timeout(25000)})
+let data=await r.json();el.textContent=r.ok&&data.version?'Connected to Supabase Auth. Sign in with your ID or email.':(data.message||'Unexpected reply, HTTP '+r.status)}
+catch(e){el.textContent=trouble(e)}}
+function trouble(e){return navigator.onLine?'Unable to reach the staff service. Check your connection and retry.':'You are offline. Connect to sign in.'}
+const edge=(data,token)=>api('/functions/v1/dm-staff',data,token)
+function login(){
+root.innerHTML=`<div class="login"><article class="glass"><div class="between">${logo}${btn('','theme(true)','flat','Theme')}</div><h1>Welcome back</h1><p class="sub">Faculty & administration · Staff access only</p><form onsubmit="auth(event)">${field('Faculty ID or email','identity','','autocomplete=username required') }${field('Password','password','','type=password required autocomplete=current-password')}${submit('Sign in →')}</form><p id="message" role="status" class="sub">Need access or a password reset? Contact your administrator.</p><div class="between">${btn('Check connection','checkConnection()','flat')}${btn('Admin recovery','recoverAdmin()','flat')}</div><small id="connection"></small><hr style="border:0;border-top:1px solid var(--line);margin:20px 0"><div class="flex"><small>Sample workspace</small>${btn('Try demo','demo()') }${btn('Faculty demo','demo(true)')}</div></article></div>`}
+async function recoverAdmin(){let email=document.querySelector('[name=identity]').value.trim();if(!email.includes('@'))return notify('Enter your admin email first.');if(!confirm('Send a recovery email? A configured recovery redirect is required.'))return;await api('/auth/v1/recover',{email});notify('Check the inbox for recovery instructions.')}
+async function gate(){let access=await api('/rest/v1/rpc/dm_access',{},session.access_token);if(access.must_change){root.innerHTML='<div class="login"><article class="glass">'+logo+'<h2>Set your personal password</h2>'+passwordForm()+btn('Cancel and sign out','logout()','flat')+'</article></div>';return}await sync(true);await reloadPending()}
+async function auth(e){e.preventDefault();let v=readFields(e),b=e.submitter;b.disabled=true;try{
+let target=v.identity.trim(),password=v.password
+let x=target.includes('@')?await api('/auth/v1/token?grant_type=password',{email:target,password}):await edge({action:'login',target,password})
+keep(x);await gate()
+}catch(err){if(session){session=null;delete sessionStorage.dt}if($('message'))$('message').textContent=err instanceof TypeError||err.name==='TimeoutError'?trouble(err):err.message;else fail(err)}finally{b.disabled=false}}
+function passwordForm(){return `<form onsubmit="changePassword(event)"><p class="sub">Use a new password with 12–64 characters. You will sign in again after changing it.</p>${field('New password','password','','type=password minlength=12 maxlength=64 required autocomplete=new-password')}${field('Confirm password','repeat','','type=password minlength=12 maxlength=64 required autocomplete=new-password')}${submit('Change password')}</form>`}
+async function changePassword(e){e.preventDefault();let v=readFields(e);if(v.password!==v.repeat)return fail(Error('Passwords must match.'));if(sample)return fail(Error('Demo mode cannot change real passwords.'));if(queue.length)return fail(Error('Sync pending submissions before changing your password.'));e.submitter.disabled=true;try{await edge({action:'change',password:v.password},session.access_token);logout(true);notify('Password changed. Sign in again.')}finally{e.submitter.disabled=false}}
+function account(){let m=db.me;pop('My account',`<h3>${h(m.name)}</h3><small>${h(m.faculty_id)} · ${h(m.email)}</small><p>${h(m.role==='Admin'?'Super Admin':m.role)} · ${h(m.department)}</p>${passwordForm()}<br><h3>Recent sign-ins · IST</h3>${(m.visits||[]).map(x=>'<small>'+dt(x)+'</small>').join('')||empty('No login activity')}</div>`)}
+function logout(force=false){stopCam();if(!force&&queue.some(x=>x.memory)&&!confirm("Discard pending reports and sign out?"))return;queue=[];draft=null;pending=[];if(session)api('/auth/v1/logout',{},session.access_token).catch(()=>{});session=null;delete sessionStorage.dt;sample=false;lastSync=0;db=null;results=[];dlg.close();registerDate='';page='Overview';mode='login';selected.clear();login()}
+async function sync(draw=false){let old=session?.user?.id,prev=db?.log[0]?.id,x=await rpc('read');if(!sample&&(!session||old!==session.user.id))return
+x.students??=[];x.staff??=[];if(!draw&&db&&['Directory','Staff','Register'].includes(page)){lastSync=Date.now();statusText();return}db=x;admin=db.me.role==='Admin';lastSync=Date.now()
+if(draw||!$('sync'))render();else{if(['Reports','Cases'].includes(page)&&$('list'))apply();if(page==='Trash')trash();if(page==='Daily' && document.activeElement?.type!=='date')daily();if(prev!==x.log[0]?.id){notify('New activity · open Alerts for updates');if(page==='Overview'&&!dlg.open)render()}statusText()}}
+function statusText(){if($('sync'))$('sync').textContent=sample?'Demo · unsaved':queue.length?queue.length+' pending · review':(Date.now()-lastSync>45000?'Sync delayed':'Synced '+new Date(lastSync).toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'}))}
+async function save(op,p,next=page){if(busy)return;busy=true;try{let x=await rpc(op,p);dlg.close();page=next;filter='';try{await sync(true)}catch{notify('Saved. Refresh to load updates.');return true}notify(op==='submit'?'Recorded · '+x.map(num).join(', '):'Saved');return true}finally{busy=false}}
+const go=(k,f='')=>{page=k;filter=f;dlg.close();render();scrollTo(0,0)}
+function render(){
+let m=db.me,nav=['Overview','Register','Cases','Directory','Daily','Reports','Alerts',...(admin?['Staff','Trash','Audit','Settings']:[])],labels={Daily:'Daily Register',Trash:'Deleted records',Register:'Register issue',Cases:admin?'Review centre':'My cases',Staff:'Faculty access',Audit:'Activity log',Directory:'Student directory'},links=nav.map((k,i)=>(i===7?'<div class="eyebrow">Administration</div>':'')+btn(labels[k]||k,"go('"+k+"')",page===k?'on':'',k)).join('')
+root.innerHTML=`<aside class="glass" id="side">${logo}<nav>${links}</nav><div class="profile"><b>${h(m.name)}</b><small>${h(m.role==='Admin'?'Super Admin':m.role)} · ${sample?'Demo':'RNSFGC'}</small>${btn('My account','account()','flat')}${btn('Sign out','logout()','flat')}</div></aside><main onclick="$('side').classList.remove('open')"><header class="between"><div class="flex">${btn('','event.stopPropagation();$(\'side\').classList.toggle(\'open\')','mobile','Menu')}${crest}<b class="wide">RNS First Grade College</b><button class="badge" id="sync" onclick="pendingReports()"></button></div><div class="flex">${btn('','sync(true)','','Audit')}${btn('','theme(true)','','Theme')}${btn(String(unread()),"go('Alerts')",'','Alerts')}<span class="avatar wide">${h(m.name[0])}</span></div></header><div class="between"><div><h1>${labels[page]||page}</h1><span class="sub">${page==='Overview'?h(m.name)+' · '+new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'}):'Discipline Management / '+h(m.role)}</span></div>${page!=='Register'?btn('Register issue',"go('Register')",'primary','Register'):''}</div><section id="view"></section></main><footer class="mobile">${['Overview','Directory','Register','Cases','Alerts'].map(k=>btn(k,"go('"+k+"')",page===k?'primary':'',k)).join('')}</footer>`
+statusText();({Daily:daily,Trash:trash,Overview:overview,Register:register,Cases:cases,Directory:directory,Reports:cases,Alerts:alerts,Audit:alerts,Staff:staff,Settings:settings})[page]()}
+const student=id=>db.students.find(s=>s.id===id)||{id,name:'Archived student'},count=id=>db.cases.filter(c=>c.student===id&&valid(c)).length,seen=()=>sample?0:+localStorage['seen'+db.me.email]||0,unread=()=>db.log.filter(l=>l.ticket&&db.cases.some(c=>c.id===l.ticket)&&l.id>seen()&&l.actor!==db.me.email).length
+function row(c){let s=student(c.student);return `<button class="row" onclick="detail(${c.id})"><span class="avatar wide">${h(s.name[0])}</span><div class="grow"><b>${h(s.name)}</b><small>${num(c.id)} · ${h(c.category)} · ${dt(c.incident)}</small></div>${c.priority==='Critical'?badge('Critical'):late(c)?badge('Overdue'):''}${badge(c.status)}</button>`}
+function bars(list){let m=new Map;list.forEach(x=>m.set(x,(m.get(x)||0)+1));return [...m].sort((a,b)=>b[1]-a[1]).slice(0,8).map(([k,v])=>`<div class="between"><span>${h(k)}</span><b>${v}</b></div><div class="bar"><i style="width:${100*v/list.length}%"></i></div>`).join('')||empty('No reports yet')}
+function streams(){return [...new Set(['BCOM','BBA','BCA',...(db.streams||[]),...db.students.map(s=>s.course)])]}
+function streamFilter(){return '<label>Stream<select id="stream" onchange="students()">'+opts(['All streams',...streams()],filter)+'</select></label>'}
+function streamCards(){return '<section class="glass"><h2>Students by stream</h2><div class="tools">'+streams().map((s,i)=>btn(h(s)+' · '+db.students.filter(a=>a.active&&a.course===s).length,"go('Directory',streams()["+i+"])")).join('')+'</div></section>'}
+function trash(){if(!admin)return; $('view').innerHTML='<br><article class="glass"><p>Deleted records are excluded from reports and faculty views. Restoring returns the previous case status.</p>'+((db.trash||[]).map(c=>`<div class="row"><div class="grow"><b>${num(c.id)} · ${h(student(c.student).name)}</b><small>${h(c.category)} · ${h(c.status)} · ${dt(c.deleted_at)}</small>${h(c.reason)}</div>${btn('Restore','removeCase('+c.id+',true)')}</div>`).join('')||empty('No deleted records'))+'</article>'}
+function removeCase(id,restore=false){if(!admin)return;let c=(restore?db.trash:db.cases).find(x=>x.id===id);if(!c)return notify('Refresh the list first.')
+let verb=restore?'Restore':'Delete'
+pop(verb+' '+num(id)+'?',`<p><b>${h(student(c.student).name)}</b> · ${h(c.category)}</p><p>${restore?'This will return the record to its previous status.':'This removes the record from all active lists and reports. Administrators can restore it from Deleted records.'}</p><form onsubmit="event.preventDefault();save('${restore?'restore':'delete'}',{id:${id},previous:'${c.status}',note:this.elements.note.value.trim()},'${restore?'Trash':'Cases'}')"><label>Reason<textarea required name="note"></textarea></label><div class="between">${btn('Cancel','dlg.close()')}<button class="${restore?'primary':'red'}">${verb} record</button></div></form>`)}
+function overview(){let a=db.cases,q=a.filter(openCase).sort((a,b)=>Number(b.priority==='Critical')-Number(a.priority==='Critical')||a.id-b.id),days=Array.from({length:7},(_,i)=>day(Date.now()-(6-i)*86400000)),vals=days.map(d=>a.filter(c=>day(c.created)===d).length)
+$('view').innerHTML=`<div class="metrics">${[['Directory','Active students',db.students.filter(s=>s.active).length,'Directory',''],['Cases','Filed today',vals[6],'Cases','Today'],['Review','Awaiting action',q.length,'Cases','Open'],['Shield','Resolved & closed',a.filter(c=>['Resolved','Closed'].includes(c.status)).length,'Cases','Done']].map(([i,t,v,k,f])=>btn('<small>'+t+'</small><strong>'+v+'</strong>',"go('"+k+"','"+f+"')",'glass',i)).join('')}</div>${streamCards()}<br><div class="split"><article class="glass"><div class="between"><h2>${admin?'Review queue':'Active cases'}</h2>${btn('View all →',"go('Cases','Open')",'flat')}</div><p class="sub">Critical first · ${q.filter(late).length} overdue after 48 hours</p>${q.slice(0,5).map(row).join('')||empty('All caught up')}</article><div class="glass"><h2>Weekly activity</h2><small>New reports · last 7 days</small><div class="chart">${vals.map((n,i)=>`<div><b>${n}</b><i style="height:${Math.round(n*95/Math.max(1,...vals))}px"></i><small>${new Date(days[i]).toLocaleDateString('en-IN',{weekday:'short'})}</small></div>`).join('')}</div><br><h2>Top categories</h2>${bars(a.map(c=>c.category).slice()).split('</i></div>').slice(0,3).join('</i></div>')+(a.length?'</i></div>':'')}</div></div><article class="glass"><div class="between"><h2>Recent reports</h2>${btn('Repeated violations',"go('Cases','Repeated')",'flat')}</div>${a.slice(0,5).map(row).join('')||empty('Register the first incident to begin.')}</article>`}
+
+let registerDate = ''
+function showDay(date) {
+  registerDate = date
+  daily()
+}
+function shiftMonth(step) {
+  const date = new Date(registerDate + 'T00:00:00Z')
+  date.setUTCMonth(date.getUTCMonth() + step, 1)
+  showDay(date.toISOString().slice(0,10))
+}
+function daily() {
+  const today = day(Date.now())
+  if (!registerDate) registerDate = today
+  const month = registerDate.slice(0,7)
+  const first = new Date(month + '-01T00:00:00Z')
+  const size = new Date(Date.UTC(first.getUTCFullYear(),first.getUTCMonth()+1,0)).getUTCDate()
+  const pretty = (d,format) => new Date(d).toLocaleDateString('en-IN',{...format,timeZone:'UTC'})
+  const label = pretty(first,{month:'long',year:'numeric'})
+  const dateLabel = pretty(registerDate,{dateStyle:'full'})
+  // Use only cases returned for this session. Match the Reports incident-date filter.
+  const grouped = new Map()
+  let total = 0, open = 0, done = 0
+  for (const item of db.cases) {
+    const key = day(item.incident)
+    if (key.slice(0,7) !== month) continue
+    if (!grouped.has(key)) grouped.set(key,[])
+    grouped.get(key).push(item)
+    total++
+    if (openCase(item)) open++
+    if (['Resolved','Closed'].includes(item.status)) done++
+  }
+  results = grouped.get(registerDate) || []
+  const cells = Array.from({length:size},(_,i)=>{
+    const key = month+'-'+String(i+1).padStart(2,'0')
+    const count = grouped.get(key)?.length || 0
+    return `<button aria-label="${key}, ${count} case${count===1?'':'s'}" aria-pressed="${key===registerDate}"
+      ${key===today?'aria-current="date"':''} onclick="showDay('${key}')">
+      ${i+1}<small>${count || '–'}</small></button>`
+  })
+  $('view').innerHTML = `<article class="glass noprint" style="margin-top:18px">
+    <div class="between"><h2>${label}</h2><div class="flex">
+    <button aria-label="Previous month" onclick="shiftMonth(-1)">‹</button>
+    <button onclick="showDay(day(Date.now()))">Today</button>
+    <button aria-label="Next month" onclick="shiftMonth(1)">›</button></div></div>
+    <p>${total} case${total===1?'':'s'} · ${open} open · ${done} resolved or closed · ${total-open-done} rejected or duplicate</p>
+    <div class="monthGrid">${'Mon Tue Wed Thu Fri Sat Sun'.split(' ').map(s=>'<small>'+s+'</small>').join('')}
+    ${'<span></span>'.repeat((first.getUTCDay()+6)%7)}${cells.join('')}</div>
+    <p class="sub">Counts by incident date (IST) for cases you can view. Select a day to see its reports.</p>
+    </article><article class="glass" style="margin-top:16px">
+    <h2 aria-live="polite">${dateLabel} · ${results.length} report${results.length===1?'':'s'}</h2>
+    <div class="flex noprint"><input type="date" aria-label="Jump to date" min="1000-01-01" max="9999-12-31"
+     value="${registerDate}" onchange="if(this.value && this.validity.valid)showDay(this.value)">
+    ${results.length?btn('Export CSV','exportCases()')+btn('Print / PDF','print()'):''}</div>
+    ${results.map(row).join('') || empty('No visible cases on this date')}</article>`
+}
+
+function cases(){
+$('view').innerHTML=`<article class="glass" style="margin-top:20px"><div class="tools"><input placeholder="Name, ID, faculty…" id="query"><select id="state">${opts(['All','Open','Today','Done','Repeated','Overdue','Critical','Pending','Under review','Clarification','Escalated','Confirmed','Warning','Action taken','Resolved','Closed','Rejected','Duplicate','Reopened'],filter)}</select><select id="cat">${opts(['All categories',...new Set([...db.categories,...db.cases.map(x=>x.category)])])}</select><select id="courseFilter">${opts(['All streams',...streams()])}</select><select id="cohort">${opts(['All classes',...new Set(db.cases.map(x=>x.cohort))])}</select></div><div class="tools"><label>From · IST<input type="date" id="from"></label><label>To · IST<input type="date" id="to"></label>${btn('Export CSV','exportCases()')}${btn('Print / PDF','print()')}</div><div id="list"></div></article>`
+document.querySelectorAll('.tools input,.tools select').forEach(el=>el.oninput=apply);apply()}
+function apply(){let f=$('state').value,q=$('query').value.trim().toLowerCase();results=db.cases.filter(c=>{
+let d=day(c.incident);return (!$('courseFilter').selectedIndex||c.cohort.split(' / ')[0]===$('courseFilter').value)&&[c.student,student(c.student).name,c.author,num(c.id),c.place,c.cohort].join(' ').toLowerCase().includes(q)&&(!$('from').value||d>=$('from').value)&&(!$('to').value||d<=$('to').value)&&(!$('cat').selectedIndex||c.category===$('cat').value)&&(!$('cohort').selectedIndex||c.cohort===$('cohort').value)&&(f==='All'||f===c.status||f==='Open'&&openCase(c)||f==='Repeated'&&valid(c)&&count(c.student)>1||f==='Overdue'&&late(c)||f==='Done'&&['Resolved','Closed'].includes(c.status)||f==='Critical'&&c.priority==='Critical'||f==='Today'&&day(c.created)===day(Date.now()))})
+$('list').innerHTML='<h2>RNSFGC · '+results.length+' reports</h2>'+(page==='Reports'?'<div class="grid"><div><h3>By category</h3>'+bars(results.map(c=>c.category))+'</div><div><h3>By class</h3>'+bars(results.map(c=>c.cohort))+'</div><div><h3>By month</h3>'+bars(results.map(c=>day(c.incident).slice(0,7)))+'</div><div><h3>By status</h3>'+bars(results.map(c=>c.status))+'</div></div>':'')+(results.map(row).join('')||empty('No matching cases'))}
+function csv(name,rows){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(v=>'"'+(/^[\s=+@-]/.test(String(v))?"'":'')+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n')],{type:'text/csv'}));a.download=name+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function exportCases(){csv('Discipline Management',[['Case','ID','Name','Class','Category','Location','Incident IST','Faculty','Priority','Status'],...results.map(c=>[num(c.id),c.student,student(c.student).name,c.cohort,c.category,c.place,dt(c.incident),c.author,c.priority,c.status])])}
+function logEntry(l){return `<div class="timeline"><b>${h(l.action)}</b> ${l.ticket?num(l.ticket):''}<small>${dt(l.at)} · ${h(l.actor)}</small><div>${h(l.note)}</div></div>`}
+function detail(id){let c=db.cases.find(x=>x.id===id);if(!c)return notify('Record no longer available. Refresh the list.');let s=student(c.student),actions=['Comment','Correction request']
+if(admin)actions.push('Private note',...(['Closed','Rejected','Duplicate'].includes(c.status)?['Reopened']:c.status==='Resolved'?['Closed','Reopened']:valid(c)?['Warning','Action taken','Resolved','Reopened']:['Under review','Clarification','Confirmed','Escalated','Rejected','Duplicate']))
+pop(num(id)+' · '+c.category,`<div class="between"><h2>${h(s.name)}</h2>${badge(c.status)}</div><small>${h(s.id)} · ${h(c.cohort)} ${s.provisional?' · Provisional ID':''}</small><div class="notice">${h(c.priority)} priority · ${h(c.place||'Location unspecified')}<br>${dt(c.incident)} IST · ${h(c.author)}<br>${count(s.id)} confirmed in your view</div>${c.file&&(admin||c.reporter===db.me.email)?btn('View evidence','evidence('+id+')'):''}<div id="evidence"></div>${admin||c.reporter===db.me.email?`<form onsubmit="event.preventDefault();save('update',{...readFields(event),id:${id},previous:'${c.status}'})">${sel('Next action','action',actions)}<textarea name="note" required placeholder="Add remarks or explain the decision"></textarea>${submit('Save update')}</form>`:''}<br>${admin?btn('Delete record','removeCase('+id+')','red'):''}<br><h2>Case history</h2>${db.log.filter(l=>l.ticket===id).map(logEntry).join('')}`)}
+async function evidence(id){let img=new Image();img.src=await rpc('file',{id});$('evidence').replaceChildren(img)}
+function alerts(){let a=page==='Audit'?db.log:db.log.filter(l=>l.ticket&&db.cases.some(c=>c.id===l.ticket)&&l.actor!==db.me.email)
+$('view').innerHTML='<br><article class="glass">'+(page==='Alerts'?'<h2>Follow-up reminders</h2>'+ (db.cases.filter(c=>openCase(c)&&(c.priority==='Critical'||Date.now()-Date.parse(c.created)>86400000||c.status==='Clarification')).map(row).join('')||empty('No reminders'))+'<br><h2>Updates</h2>':'')+(a.map(l=>l.ticket&&db.cases.some(c=>c.id===l.ticket)?`<button class="row" onclick="detail(${l.ticket})"><div class="grow">${logEntry(l)}</div>${l.id>seen()?badge('New'):''}</button>`:logEntry(l)).join('')||empty('No activity'))+'</article>';if(page==='Alerts'&&!sample)localStorage['seen'+db.me.email]=db.log[0]?.id||0}
+function directory(){ $('view').innerHTML=`<br><article class="glass"><div class="flex">${admin?btn('Add student','editStudent(-1)')+btn('Import CSV','importer()')+btn('Export roster','roster()')+btn('Promote class','promote()'):''}${btn('Scan ID','scan()')}</div>${streamFilter()}<input id="search" placeholder="Search name, UUCMS, course, section or term" oninput="students()"><p id="total" class="sub"></p><div id="pool"></div></article>`;students()}
+function students(){let q=$('search').value.trim().toUpperCase(),reg=page==='Register',n=0
+$('pool').innerHTML=db.students.map((s,i)=>{
+if(($('stream').selectedIndex>0&&$('stream').value!==s.course)||(reg&&!s.active)||![s.id,s.name,s.course,s.section,s.term].join(' ').toUpperCase().includes(q))return ''
+n++;return `<button type="button" class="row" onclick="${reg?'pick':'profile'}(${i})"><span class="avatar">${reg?(selected.has(s.id)?'✓':'+'):h(s.name[0])}</span><div class="grow"><b>${h(s.name)}</b><small>${h([s.id,s.course,s.term,s.section].filter(Boolean).join(' · '))}</small></div>${!s.active?badge('Archived'):s.provisional?badge('Provisional'):''}</button>`}).join('')||empty('No students found');$('total').textContent=n+' matches'+(reg?' · '+selected.size+' selected':'')}
+function profile(i){let s=db.students[i];pop(s.name,`<p>${h([s.id,s.course,s.term,s.section].join(' '))}</p>${s.provisional?'<p class="notice">Possible registration number. Verify before official action.</p>':''}<div class="flex">${admin?btn('Edit student','editStudent('+i+')'):''}${s.active?btn('Report issue','go(\'Register\');pick('+i+')','primary'):''}</div><br><h2>Visible history · ${count(s.id)} confirmed</h2>${db.cases.filter(c=>c.student===s.id).map(row).join('')||empty('No visible cases')}`)}
+function editStudent(i){let s=db.students[i]||{};pop('Student details',`<form onsubmit="event.preventDefault();save('students',{rows:[readFields(event)]})">${field('UUCMS','id',s.id,'required pattern=[A-Z0-9_-]+ '+(s.id?'readonly':''))}${field('Name','name',s.name,'required')}${sel('Stream','course',streams(),s.course||($('stream')?.selectedIndex>0?$('stream').value:'BCA'))}${field('Section','section',s.section)}${field('Academic year / semester','term',s.term)}${sel('Provisional number','provisional',['true','false'],String(s.provisional??true))}${sel('Active','active',['true','false'],String(s.active??true))}${submit('Save student')}</form>`)}
+const headers=['id','name','course','section','term','provisional','active']
+function roster(){csv('Directory',[headers,...db.students.map(s=>headers.map(k=>s[k]))])}
+function importer(){pop('Import roster',`<p>Use the exported CSV format. Matching IDs update existing records. Do not include line breaks within fields.</p>${btn('Download template','csv(\'Template\',[headers])')}<input type=file accept=".csv" onchange="parseRows(this)"><div id="preview"></div>`)}
+let pending=[]
+async function parseRows(el){$('preview').innerHTML='';let rows=(await el.files[0].text()).trim().split(/\r?\n/).map(r=>r.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/).map(x=>x.trim().replace(/^"|"$/g,'').replaceAll('""','"')))
+if(rows.shift().join()!=headers.join()||!rows.length||rows.some(r=>r.length!==7||!/^([A-Z0-9_-]+)$/.test(r[0])||!r[1]||!r[2]||!r.slice(5).every(x=>/^(true|false)$/i.test(x)))||new Set(rows.map(r=>r[0])).size!==rows.length)throw Error('Use the template. Check IDs, duplicate rows and true/false fields.')
+pending=rows.map(r=>Object.fromEntries(headers.map((k,i)=>[k,r[i]])));$('preview').innerHTML='<div class="notice">'+pending.length+' rows · '+pending.filter(x=>db.students.some(s=>s.id===x.id)).length+' existing records will change.</div>'+btn('Confirm import',"save('students',{rows:pending})",'primary')}
+function promote(){let classes=[...new Set(db.students.filter(s=>s.active&&s.term).map(s=>[s.course,s.term,s.section].join(' / ')))];if(!classes.length)return notify('Assign terms using the roster CSV first.');pop('Promote or archive',`<form onsubmit="moveClass(event)">${sel('Current class','group',classes)}${field('New academic year / semester or ARCHIVE','term','','required')}${submit('Review change')}</form>`)}
+function moveClass(e){e.preventDefault();let v=readFields(e),rows=db.students.filter(s=>s.active&&[s.course,s.term,s.section].join(' / ')===v.group).map(s=>({...s,...(v.term==='ARCHIVE'?{active:false}:{term:v.term})}));if(confirm('Update '+rows.length+' students?'))save('students',{rows})}
+const roles=['Faculty','Coordinator','HOD'],staffCols=['name','email','department','designation','role','streams','sections','faculty_id']
+const parts=v=>[...new Set(String(v||'').toUpperCase().split(/[|,]/).map(s=>s.trim()).filter(Boolean))]
+function staff(){
+$('view').innerHTML=`<br><article class="glass"><div class="between"><h2>Staff accounts</h2><div class="flex">${btn('Bulk import','bulkStaff()')}${btn('Add faculty','editStaff(-1)','primary','Register')}</div></div><br><div class="tools"><input id="findStaff" placeholder="Name, ID or email" oninput="staffRows()"><select id="department" onchange="staffRows()">${opts(['All departments',...new Set([...streams(),...db.staff.map(m=>m.department).filter(Boolean)])])}</select><select id="availability" onchange="staffRows()">${opts(['All statuses','Active','Inactive','Needs login','Temporary password'])}</select></div><div id="people"></div></article>`;staffRows()}
+function staffRows(){let q=$('findStaff').value.toLowerCase(),d=$('department'),a=$('availability').selectedIndex
+$('people').innerHTML=db.staff.map((m,i)=>{if(![m.name,m.email,m.faculty_id].join(' ').toLowerCase().includes(q)||d.selectedIndex&&d.value!==m.department||![true,m.active,!m.active,!m.account_id,m.must_change][a])return ''
+return `<button class="row" onclick="editStaff(${i})"><div class="grow"><b>${h(m.name)}</b><small>${h(m.faculty_id)} · ${h(m.email)}</small><small>${h([m.department,m.designation].filter(Boolean).join(' · '))} · Last sign-in ${m.last_login?dt(m.last_login):'Never'}</small></div><div>${badge(m.role==='Admin'?'Super Admin':m.role)}<small>${m.locked?'Provisioning':!m.active?'Inactive':!m.account_id?'Needs login':m.must_change?'Temporary password':'Active'}</small></div></button>`}).join('')||empty('No matching staff')}
+function editStaff(i){let m=db.staff[i]||{};if(m.role==='Admin')return account()
+pop(i<0?'Add faculty':'Manage faculty',`<form onsubmit="saveStaff(event,${i})">${field('Faculty ID','faculty_id',m.faculty_id,i<0?'placeholder="Automatic · RNS-FAC-…"':'readonly')}${field('Full name','name',m.name,'required')}${field('Official email','email',m.email,'type=email required '+(i<0?'':'readonly'))}<div class="grid">${field('Department','department',m.department,'required') }${field('Designation','designation',m.designation,'required')}</div>${sel('Access level','role',roles,m.role)}<div class="flex">${streams().map(s=>`<label class="flex"><input type="checkbox" name="streams" value="${h(s)}" ${m.streams?.includes(s)?'checked':''}>${h(s)}</label>`).join('')}</div>${field('Assigned sections · comma separated','sections',m.sections?.join(', '),'placeholder="A, B, C"')}<small>Faculty see their submissions. HODs monitor selected streams. Coordinators monitor selected streams and sections. Leave faculty assignments empty for access to the entire active directory. Students without a section won’t match specific sections.</small>${sel('Account status','active',['Active','Inactive'],m.active===false?'Inactive':'Active')}<div class="flex">${submit(i<0?'Create account':'Save changes')}${i>=0&&m.active?btn(m.account_id?'Reset password':'Create login','issueOne('+i+')'):''}</div></form><p class="sub">New active accounts receive a generated temporary password. Copy it once and share it privately. No email is sent.</p>`)}
+function normalizeStaff(v,isNew){
+let p={...v,name:v.name.trim(),email:v.email.trim().toLowerCase(),faculty_id:v.faculty_id.trim().toUpperCase(),streams:parts(v.streams),sections:parts(v.sections),new:isNew,active:v.active!=='Inactive'}
+if(!p.name||!p.department.trim()||!p.designation.trim()||!/^\S+@\S+\.\S+$/.test(p.email)||!roles.includes(p.role)||p.faculty_id&&!/^[A-Z0-9_-]{3,40}$/.test(p.faculty_id))throw Error('Check name, email, ID, department, designation and role.')
+if(p.streams.some(x=>!streams().includes(x))||p.role!=='Faculty'&&!p.streams.length||p.role==='Coordinator'&&!p.sections.length)throw Error('Check stream and section assignments.')
+if(isNew&&db.staff.some(m=>m.email===p.email||p.faculty_id&&m.faculty_id===p.faculty_id))throw Error('ID or email already exists.')
+return p}
+async function writeStaff(p){
+if(!sample)return rpc('manage_staff',p)
+let i=db.staff.findIndex(m=>m.email===p.email),id=p.faculty_id||'RNS-FAC-'+String(db.staff.length).padStart(3,'0')
+db.staff[i<0?db.staff.length:i]={...db.staff[i],...p,faculty_id:id};return id}
+async function issue(id){
+if(sample){let m=db.staff.find(s=>s.faculty_id===id);m.account_id='sample';m.must_change=true;return 'DEMO-ONLY-'+crypto.randomUUID().slice(0,8)}
+let r=await edge({action:'issue',target:id},session.access_token);return r.temporary}
+function showCredentials(lines){pop('Account results',`<p>Copy now. Temporary passwords cannot be retrieved after closing this window. Deliver each password only to its intended recipient.</p><textarea id="issued" readonly rows="7">${h(lines.join('\n\n'))}</textarea><div class="flex">${btn('Copy credentials','copyLogin()','primary')}${btn('Done','dlg.close()')}</div>`)}
+async function copyLogin(){let v=$('issued');v.select();try{await navigator.clipboard.writeText(v.value);$('problem').textContent='Copied. Clear your clipboard after sharing.'}catch{$('problem').textContent='Press Ctrl+C to copy.'}}
+async function issueOne(i){let m=db.staff[i];if(busy||!confirm((m.account_id?'Replace password and end active access for ':'Create a login for ')+m.email+'?'))return;busy=true;try{let t=await issue(m.faculty_id);showCredentials([m.email+' · '+m.faculty_id+'\nTemporary password: '+t]);await sync(true)}finally{busy=false}}
+async function saveStaff(e,i){e.preventDefault();let p=normalizeStaff({...readFields(e),streams:new FormData(e.target).getAll('streams')},i<0)
+if(i>=0&&!p.active&&!confirm('Deactivate this account? Access ends immediately. Existing complaints remain.'))return
+await provision([p])}
+async function provision(rows){if(busy)return;busy=true;let lines=[]
+try{pop('Saving accounts','<p id="progress">Please keep this window open.</p>');dlg.oncancel=e=>e.preventDefault();dlg.querySelector('button').disabled=true
+for(let p of rows){let id;try{id=await writeStaff(p);let t=p.new&&p.active?await issue(id):'';lines.push(p.email+' · '+id+(t?'\nTemporary password: '+t:' · Saved'))}catch(e){lines.push(p.email+' · '+(id?'Profile saved. Use Create login to retry. ':'')+e.message)}
+$('progress').textContent=lines.length+' of '+rows.length+' processed'}
+showCredentials(lines);await sync(true)}finally{busy=false;dlg.oncancel=null}}
+function bulkStaff(){pop('Import faculty',`<p>Choose an Excel workbook (.xlsx, first sheet) or CSV. Use the template headers. Enter Faculty, Coordinator or HOD. Separate several streams or sections with |. Leave faculty_id blank for automatic numbering.</p>${btn('Download CSV template',"csv('Faculty_Template',[staffCols])")}<input type="file" accept=".xlsx,.csv" onchange="loadStaffFile(this.files[0])"><div id="batch"></div>`)}
+async function excelRows(file){
+let b=await file.arrayBuffer(),v=new DataView(b),u=i=>v.getUint16(i,true),w=i=>v.getUint32(i,true),decode=x=>new TextDecoder().decode(x)
+let end=b.byteLength-22;while(end>0&&w(end)!==0x06054b50)end--;if(!end)throw Error('Invalid Excel workbook.')
+let pos=w(end+16),entries=new Map()
+for(let i=0;i<u(end+10);i++){if(w(pos)!==0x02014b50)throw Error('Invalid workbook index.')
+let n=u(pos+28),name=decode(b.slice(pos+46,pos+46+n));entries.set(name,pos);pos+=46+n+u(pos+30)+u(pos+32)}
+async function xml(name){let j=entries.get(name);if(j===undefined)return null
+let offset=w(j+42),start=offset+30+u(offset+26)+u(offset+28),data=b.slice(start,start+w(j+20))
+if(w(j+24)>5000000)throw Error('Sheet too large.')
+if(u(j+10)===8){let reader=new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader(),chunks=[],size=0;while(true){let {done,value}=await reader.read();if(done)break;if((size+=value.length)>5000000){await reader.cancel();throw Error('Sheet too large.')}chunks.push(value)}data=await new Blob(chunks).arrayBuffer()}
+let doc=new DOMParser().parseFromString(decode(data),'application/xml');if(doc.querySelector('parsererror'))throw Error('Invalid workbook XML.');return doc}
+let strings=await xml('xl/sharedStrings.xml'),shared=strings?[...strings.querySelectorAll('si')].map(s=>s.textContent):[],sheet=await xml('xl/worksheets/sheet1.xml');if(!sheet)throw Error('Save the first sheet as CSV and retry.')
+return [...sheet.querySelectorAll('sheetData row')].map(r=>{let row=Array(8).fill('');for(let c of r.querySelectorAll('c')){let ref=c.getAttribute('r');if(!/^[A-H]\d+$/.test(ref))continue;let z=c.querySelector('v')?.textContent||'';row[ref.charCodeAt(0)-65]=c.getAttribute('t')==='s'?shared[Number(z)]:c.querySelector('is')?.textContent||z}return row})}
+let batch=[]
+async function loadStaffFile(file){
+batch=[];$('problem').textContent='';$('batch').innerHTML='';if(!file)return;if(file.size>3000000)throw Error('Use a workbook under 3 MB.')
+let rows=/\.xlsx$/i.test(file.name)?await excelRows(file):(await file.text()).trim().split(/\r?\n/).map(r=>r.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/).map(x=>x.trim().replace(/^"|"$/g,'').replaceAll('""','"')))
+rows=rows.filter(r=>r.some(x=>x.trim()));if(rows.shift()?.map(x=>x.trim().toLowerCase()).join()!==staffCols.join()||!rows.length)throw Error('Check the template headers and add at least one row.')
+let emails=new Set,ids=new Set
+batch=rows.map((row,i)=>{try{let v=normalizeStaff(Object.fromEntries(staffCols.map((k,n)=>[k,(row[n]||'').trim()])),true);if(emails.has(v.email)||v.faculty_id&&ids.has(v.faculty_id))throw Error('Duplicate email or ID');emails.add(v.email);ids.add(v.faculty_id);return v}catch(e){throw Error('Row '+(i+2)+' · '+e.message)}})
+$('batch').innerHTML='<div class="scroll">'+batch.map(v=>'<div class="notice">'+h(v.name)+' · '+h(v.role)+'<small>'+h([v.email,v.department,v.streams.join('/'),v.sections.join('/')].join(' · '))+'</small></div>').join('')+'</div>'+btn('Create '+batch.length+' accounts','provision(batch)','primary')}
+function settings(){$('view').innerHTML=`<br><article class="glass"><h2>Incident categories</h2><p>One per line. Changes apply to future submissions.</p><textarea id="items" rows="12">${h(db.categories.join('\n'))}</textarea>${btn('Save categories',"save('categories',{items:[...new Set($('items').value.split('\\n').map(x=>x.trim()).filter(Boolean))]})",'primary')}<br><br><h2>Review reminders</h2><p>Critical cases appear immediately. Open cases get a reminder after 24 hours and an overdue flag after 48 hours. Only confirmed cases count toward repeat reviews.</p></article>`}
+
+function register(){selected.clear();regToken=crypto.randomUUID()
+$('view').innerHTML=`<div class="grid"><article class="glass"><div class="between"><h2>1 · Choose students</h2>${btn('Scan ID','scan()')}</div>${streamFilter()}<input id="search" placeholder="Name or registration number" oninput="students()"><small id="total"></small><div class="scroll" id="pool"></div></article><form class="glass" id="incident" onsubmit="review(event)"><h2>2 · Incident details</h2><div id="picked"></div><div class="flex">${db.categories.map((s,i)=>btn(h(s),'chooseCategory('+i+')','chip')).join('')}</div><input type=hidden name="category"><div class="grid">${field('Incident time · IST','incident',now(),'type=datetime-local required') }${sel('Priority','priority',['Normal','High','Critical'])}</div>${field('Location','place')}<label>Remarks<textarea name="note" placeholder="Describe what you observed"></textarea></label><label>Evidence · one student only, JPEG or PNG up to 500 KB<input type=file id="photo" accept="image/png,image/jpeg"></label>${submit('Review submission →')}</form></div>`;students();picks()}
+function chooseCategory(i){$('incident').elements.category.value=db.categories[i];document.querySelectorAll('.chip').forEach((e,n)=>e.classList.toggle('choice',n===i))}
+function pick(i){let s=db.students[i];if(selected.has(s.id))selected.delete(s.id);else selected.add(s.id);picks();students()}
+function picks(){$('picked').innerHTML='<div class="notice">'+([...selected].map(id=>btn(h(student(id).name)+' ×','pick('+db.students.indexOf(student(id))+')','flat')).join('')||'Select one or more students')+'</div>'}
+let draft,queue=[],flushing=false
+async function review(e){e.preventDefault();let v=readFields(e);if(!selected.size||!v.category)return notify('Choose students and an issue category.');if(v.category==='Other'&&!v.note.trim())return notify('Describe the incident first.')
+let file=$('photo').files[0];if(file&&(file.size>512000||selected.size!==1||!['image/png','image/jpeg'].includes(file.type)))return notify('Use one JPEG or PNG under 500 KB for one student.')
+draft={...v,token:regToken,students:[...selected],incident:new Date(v.incident+':00+05:30').toISOString(),file:file?await new Promise((ok,no)=>{let r=new FileReader;r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(file)}):''}
+pop('Confirm '+selected.size+' report(s)',`<p>${h(v.category)} · ${dt(draft.incident)} IST · ${h(v.priority)}</p><p>${h(v.place)} · ${h(v.note)}</p><div class="scroll">${draft.students.map(id=>'<p>'+h(student(id).name)+' · '+h(id)+(student(id).provisional?' · Provisional':'')+'</p>').join('')}</div><p class="notice">Check each name and registration number. Each student gets a separate case.</p><div class="flex">${btn('Edit','dlg.close()')}${btn('Confirm and submit','sendDraft()','primary')}</div>`)}
+async function sendDraft(){if(busy)return
+try{await save('submit',draft,'Cases')}catch(e){if(e.message.includes('Possible duplicate')){if(confirm(e.message+' Submit as a separate incident?')){draft.override='yes';return sendDraft()}return}
+if((e.name==='TypeError'||e.name==='TimeoutError'||e.retry||!navigator.onLine)&&!sample&&db){
+ let item={owner:db.me.email,data:draft};if(queue.some(x=>x.data.token===draft.token))return
+ try{await stash(item)}catch{item.memory=true}
+ queue.push(item);go('Overview');return notify(item.memory?'Pending in this tab. Keep it open.':'Saved on this device. Pending upload.')
+}throw e}}
+let outbox
+function requestValue(r){return new Promise((ok,no)=>{r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
+async function box(){
+ if(!outbox){let r=indexedDB.open('rns-outbox',1);r.onupgradeneeded=()=>r.result.createObjectStore('pending');outbox=await requestValue(r)}
+ return outbox
+}
+async function transact(action){let dbx=await box();return new Promise((resolve,reject)=>{let tx=dbx.transaction('pending','readwrite');tx.oncomplete=resolve;tx.onabort=()=>reject(tx.error);action(tx.objectStore('pending'))})}
+async function localKey(owner){let store=await box(),name='key-'+owner
+ const read=()=>requestValue(store.transaction('pending').objectStore('pending').get(name))
+ let k=await read();if(k)return k
+ let fresh=await crypto.subtle.generateKey({name:'AES-GCM',length:256},false,['encrypt','decrypt'])
+ try{await transact(s=>s.add(fresh,name))}catch{}
+ return read()
+}
+async function stash(item){
+ let owner=item.owner,iv=crypto.getRandomValues(new Uint8Array(12)),key=await localKey(owner)
+ let ciphertext=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,new TextEncoder().encode(JSON.stringify(item.data)))
+ await transact(s=>s.put({iv,ciphertext},owner+'|'+item.data.token))
+}
+async function reloadPending(){
+ if(!db||sample)return
+ let owner=db.me.email
+ try{
+ let store=await box(),rows=await requestValue(store.transaction('pending').objectStore('pending').getAll(IDBKeyRange.bound(owner+'|',owner+'|\uffff')))
+ for(let row of rows){let key=await localKey(owner),data=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:row.iv},key,row.ciphertext)))
+ if(db?.me.email===owner&&!queue.some(x=>x.data.token===data.token))queue.push({owner,data})}
+ statusText();if(queue.length)await flush()
+ }catch{notify('Local storage unavailable. Keep this tab open for pending reports.')}
+}
+async function removeItem(item){await transact(s=>s.delete(item.owner+'|'+item.data.token));queue=queue.filter(x=>x!==item);statusText()}
+function pendingReports(){if(!queue.length)return notify('No pending reports')
+ pop('Pending reports',queue.map((item,i)=>'<div class="notice">'+h(item.data.category)+' · '+dt(item.data.incident)+' · '+item.data.students.length+' student(s)<small>'+h(item.error||'Waiting for connection')+'</small>'+btn('Discard pending copy','discardItem('+i+')','flat')+'</div>').join('')+btn('Retry now','dlg.close();flush()','primary'))}
+async function discardItem(i){if(!flushing&&confirm('Discard this local copy? Check the case list first.')){let item=queue[i];await removeItem(item);dlg.close()}}
+async function flush(){
+ if(flushing||busy||!db||sample||!navigator.onLine)return
+ flushing=true
+ try{for(let item of [...queue]){
+ if(!db||item.owner!==db.me.email||!session)break
+ try{let ids=await rpc('submit',item.data);await removeItem(item);notify('Synced '+ids.map(num).join(', '));await sync(page==='Overview')}
+ catch(e){item.error=e.message;if(/Access denied|expired|JWT/i.test(e.message))break}
+ }}finally{flushing=false;statusText()}
+}
+window.addEventListener('online',flush)
+window.onbeforeunload=e=>{if(queue.some(x=>x.memory)){e.preventDefault();e.returnValue=''}}
+function stopCam(){stream?.getTracks().forEach(t=>t.stop());stream=null}
+async function scan(){if(!window.BarcodeDetector)return notify('Camera scanning unavailable in this browser. Use UUCMS search or a USB scanner.')
+pop('Scan a registration number','<video id="cam" autoplay muted playsinline></video><p>Point at a code containing the student ID.</p>')
+let d=new BarcodeDetector(),v=$('cam');stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment'}});if(!$('cam'))return stopCam();v.srcObject=stream;await v.play();while(stream&&$('cam')===v){let r=await d.detect(v);if(r.length){let i=db.students.findIndex(s=>s.active&&s.id===r[0].rawValue.trim().toUpperCase());if(i>=0){dlg.close();$('stream').selectedIndex=0;$('search').value=db.students[i].id;students();if(page==='Register'&&!selected.has(db.students[i].id))pick(i);return}$('problem').textContent='No matching active registration number.'}await new Promise(r=>setTimeout(r,350))}}
+function demo(faculty=false){delete sessionStorage.dt;session=null;
+sample=true;let me={email:'admin@example.invalid',name:'Demo Admin',role:'Admin',active:true},students=['Asha M','Ravi K','Mira S','Arun V','Nisha P','Dev R','Riya A','Sahil N'].map((name,i)=>({name,id:'DEMO00'+i,course:'BCA',term:'2026 · VI',section:i%2?'A':'B',active:true})),categories=['Uniform','ID card','Late arrival','Footwear','Other'],cases=Array.from({length:17},(_,i)=>({id:17-i,student:students[i%8].id,author:'Demo Faculty',reporter:'demo@example.invalid',created:new Date(Date.now()-Math.floor(i/3)*86400000).toISOString(),incident:new Date(Date.now()-Math.floor(i/3)*86400000).toISOString(),cohort:'BCA / VI / '+students[i%8].section,category:categories[i%4],priority:i===2?'Critical':'Normal',status:['Pending','Under review','Escalated','Clarification','Confirmed','Resolved','Closed','Rejected'][i%8]}))
+db={me,trash:[],staff:[{...me,faculty_id:'RNS-ADMIN-001',account_id:'demo'}],students,categories,cases,log:cases.map(c=>({id:c.id,ticket:c.id,actor:c.reporter,action:'Submitted',at:c.created,note:'Sample report'}))};admin=true;if(faculty){db.me={name:'Demo Faculty',email:'demo@example.invalid',role:'Faculty'};admin=false}render()}
+function mock(op,p){if(op==='read')return db
+let log=(action,ticket,note)=>db.log.unshift({id:db.log.length+1,actor:db.me.email,at:new Date(),action,ticket,note})
+if(['delete','restore'].includes(op)){if(!admin)throw Error('Admin required');if(!p.note)throw Error('Enter a reason');let [from,to]=op==='delete'?[db.cases,db.trash]:[db.trash,db.cases],i=from.findIndex(c=>c.id===p.id);if(i<0)throw Error('Unavailable');let c=from.splice(i,1)[0];to.unshift({...c,deleted_at:new Date(),reason:p.note});log(op==='delete'?'Deleted':'Restored',p.id,p.note);return true}
+if(op==='submit')return p.students.map(student=>{let id=Math.max(0,...db.cases.concat(db.trash).map(x=>x.id))+1;db.cases.unshift({...p,id,student,created:new Date(),author:db.me.name,reporter:db.me.email,status:'Pending',cohort:db.students.find(s=>s.id===student).course});log('Submitted',id,p.note);return id})
+if(op==='file')return db.cases.find(c=>c.id===p.id).file
+if(op==='update'){if(!['Comment','Private note','Correction request'].includes(p.action))db.cases.find(c=>c.id===p.id).status=p.action;log(p.action,p.id,p.note)}
+if(op==='categories')db.categories=p.items
+if(['students','staff'].includes(op)){let k=op==='staff'?'email':'id';for(let v of p.rows||[p]){v.active=String(v.active)==='true';v.provisional=String(v.provisional)==='true';db[op]=[v,...db[op].filter(x=>x[k]!==v[k])]}}return true}
+async function start(){let q=new URLSearchParams(location.hash.slice(1));if(q.has('access_token')){history.replaceState(null,'',location.pathname);keep({access_token:q.get('access_token'),refresh_token:q.get('refresh_token'),expires_at:Date.now()/1000+Number(q.get('expires_in'))});if(q.get('type')==='recovery'){login();pop('Choose a new password','<form onsubmit="resetPassword(event)">'+field('Password','password','','type=password minlength=8 required')+submit('Update password')+'</form>');return}}
+login();if(session)try{if(session.expires_at<Date.now()/1000+60)keep(await api('/auth/v1/token?grant_type=refresh_token',{refresh_token:session.refresh_token}));await gate()}catch(e){logout();fail(e)}}
+async function resetPassword(e){e.preventDefault();let r=await fetch(base+'/auth/v1/user',{method:'PUT',headers:{Authorization:'Bearer '+session.access_token,'Content-Type':'application/json'},body:JSON.stringify(readFields(e))});if(!r.ok)throw Error('Password update failed. Request a fresh link.');logout();notify('Password updated. Sign in again.')}
+setInterval(async()=>{if(!document.hidden&&db&&!sample&&session&&!busy&&navigator.onLine){try{await flush();await sync()}catch(e){if(/Access denied|expired|refresh token|JWT/i.test(e.message)){logout(true);notify('Sign in again or contact your administrator.')}else statusText()}}},12000)
+if(location.protocol==='https:'&&'serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{})
+start()</script></body></html>
